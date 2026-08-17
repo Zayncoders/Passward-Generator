@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Passward Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="copy-message" id="copy-btn-message">
+        <p>Copied to clipboard!</p>
+    </div>
+
+    <div class="container">
+        <div class="heading">
+            <h1>Passward Generator</h1>
+        </div>
+        <div class="display-container">
+            <div class="passward_display" id="passward_display">NOE^x</div>
+            <i class="modified-copy-btn fa-regular fa-copy" id="copy-btn"></i>
+        </div>
+        <div class="error" id="error">Please Select At Least 1 Character Type!</div>
+
+        <div class="user-selection-grip">
+            <label class="inputs-container">
+                <input type="checkbox" checked name="" id="upperCase">
+                <label for="upperCase">UpperCase</label>
+            </label>
+            <label class="inputs-container" for="LowerCase">
+                <input type="checkbox" name="" id="LowerCase">
+                <label for="LowerCase">LowerCase</label>
+            </label>
+            <label class="inputs-container">
+                <input type="checkbox" checked name="" id="Symbols">
+                <label for="Symbols">Symbols</label>
+            </label>
+            <label class="inputs-container">
+                <input type="checkbox" name="" id="Numbers">
+                <label for="Numbers">Numbers</label>
+            </label>
+        </div>
+        <div class="range_slider">
+            <input type="range" min="4" max="32" name="" id="range-slider" value="12">
+            <p class="range-counter" id="range-counter">12</p>
+        </div>
+        <div class="button-container">
+            <button class="generate-btn" id="generate-btn">Generate Passward</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
